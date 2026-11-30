@@ -45,7 +45,7 @@
         { "@type": "Question", "name": "Can I remove the Gemini button from Gmail without turning off smart features?",
           "acceptedAnswer": { "@type": "Answer", "text": "Gmail has no setting that only hides the Gemini star button. Turning off smart features removes many AI features but also removes your inbox category tabs, Smart Compose and Smart Reply, and the Gemini button can still appear. A browser extension such as Tidy for Gmail can hide the button while leaving those features on." } },
         { "@type": "Question", "name": "What do I lose if I turn off smart features in Gmail?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Turning off smart features in Gmail, Chat, and Meet removes features such as the Primary, Promotions and Social category tabs, Smart Compose, Smart Reply, and summary cards for travel, packages and orders, along with AI overviews." } },
+          "acceptedAnswer": { "@type": "Answer", "text": "If you use Gmail's own smart features switch, you lose the Primary, Promotions and Social category tabs, Smart Compose, Smart Reply, and summary cards for travel, packages and orders, along with AI overviews. This only happens with Gmail's switch; Tidy for Gmail does not remove any of these." } },
         { "@type": "Question", "name": "How do I stop Gmail nudges like 'Received 3 days ago. Reply?'",
           "acceptedAnswer": { "@type": "Answer", "text": "Open Settings, choose See all settings, and on the General tab find Nudges. Uncheck Suggest emails to reply to and Suggest emails to follow up on, then click Save Changes." } }
       ]
@@ -94,8 +94,9 @@
   <ul>
     <li><strong>Just want AI Inbox gone?</strong> Gmail has its own switch. It takes 30 seconds (<a href="#ai-inbox">steps below</a>).</li>
     <li><strong>Want the "Reply?" reminders gone?</strong> Gmail has a switch for nudges too (<a href="#nudges">steps below</a>).</li>
-    <li><strong>Want the Gemini star, "Help me write" and summaries gone?</strong> Gmail's only built-in way is turning off <em>smart features</em>, which also removes your inbox tabs, Smart Compose and Smart Reply. If you want to keep those, use a browser extension that hides the buttons instead (<a href="#keep-features">see below</a>).</li>
+    <li><strong>Want the Gemini star, "Help me write" and summaries gone?</strong> Gmail's only built-in way is turning off <em>smart features</em>, which also removes your inbox tabs, Smart Compose and Smart Reply. If you want to keep those, use a browser extension that hides the buttons instead and changes nothing else (<a href="#keep-features">see below</a>).</li>
   </ul>
+  <p style="font-size:14px;color:var(--muted);margin-top:-6px">Heads up: every "loss" described in this guide (inbox tabs, Smart Compose, summary cards, and so on) only happens if you use one of <strong>Gmail's own</strong> switches below. Tidy for Gmail, the extension described near the end, never removes any of them.</p>
 
   <h2 id="ai-inbox">How to turn off AI Inbox in Gmail</h2>
   <p>AI Inbox is the separate "AI Inbox" view in Gmail's left sidebar. You can hide it on its own without affecting anything else.</p>
@@ -117,24 +118,24 @@
   </ol>
 
   <h2 id="smart-features">How to turn off smart features in Gmail (and what you lose)</h2>
-  <p>This is the setting most "turn off Gemini" articles point to. It works for a lot of AI features, but it's an all-or-nothing switch.</p>
+  <p>This is the setting most "turn off Gemini" articles point to. It works for a lot of AI features, but it's an all-or-nothing switch — these are <strong>Gmail's own settings</strong>, not Tidy. If you'd rather keep everything below and just hide the buttons, skip to <a href="#keep-features">Hide Gemini but keep your features</a>.</p>
   <ol>
     <li>Click the <strong>gear icon</strong> → <strong>See all settings</strong>.</li>
     <li>On the <strong>General</strong> tab, find <strong>Smart features</strong>.</li>
     <li>Uncheck <strong>Turn on smart features in Gmail, Chat, and Meet</strong>.</li>
     <li>Confirm with <strong>Turn off and reload</strong>.</li>
   </ol>
-  <div class="callout"><strong>What this also turns off:</strong> the Primary, Promotions and Social <strong>category tabs</strong>, <strong>Smart Compose</strong> (suggested text as you type), <strong>Smart Reply</strong> (quick reply suggestions), and <strong>summary cards</strong> for travel, packages and orders, along with AI overviews. Many people only realize this after their inbox tabs disappear.</div>
+  <div class="callout"><strong>What Gmail's switch also turns off (Tidy never does this):</strong> the Primary, Promotions and Social <strong>category tabs</strong>, <strong>Smart Compose</strong> (suggested text as you type), <strong>Smart Reply</strong> (quick reply suggestions), and <strong>summary cards</strong> for travel, packages and orders, along with AI overviews. Many people only realize this after their inbox tabs disappear.</div>
 
   <h2 id="workspace">How to turn off Google Workspace smart features</h2>
-  <p>There's a second, separate switch for smart features across Google's apps.</p>
+  <p>There's a second, separate switch for smart features across Google's apps — again, this is Gmail's own setting, not Tidy.</p>
   <ol>
     <li>Click the <strong>gear icon</strong> → <strong>See all settings</strong>.</li>
     <li>On the <strong>General</strong> tab, find <strong>Google Workspace smart features</strong> and click <strong>Manage Workspace smart feature settings</strong>.</li>
     <li>Turn off <strong>Smart features in Google Workspace</strong> (and, if you like, <strong>Smart features in other Google products</strong>).</li>
     <li>Click <strong>Save</strong>.</li>
   </ol>
-  <p>This removes AI overviews and the Gemini side panel, but the Gemini star icon can still appear. It also stops other Google apps from using your Gmail, so, for example, Google Calendar may no longer add flight bookings and invitations from your email automatically.</p>
+  <div class="callout"><strong>What this switch also turns off (Tidy never does this):</strong> AI overviews and the Gemini side panel, but the Gemini star icon can still appear. It also stops other Google apps from using your Gmail, so, for example, Google Calendar may no longer add flight bookings and invitations from your email automatically.</div>
 
   <h2 id="comparison">Comparison: what each option hides</h2>
   <div class="table-wrap">
@@ -152,6 +153,7 @@
     </table>
   </div>
   <p style="font-size:14px;color:var(--muted)">Google changes these features often, and results can differ between personal and work accounts.</p>
+  <p><strong>The short version:</strong> every Gmail option above that hides AI also removes something else you probably use. Tidy is the only option here that hides everything and keeps everything else.</p>
 
   <h2 id="keep-features">How to hide Gemini but keep your Gmail features</h2>
   <p>If you like your inbox tabs, package tracking and Smart Compose but don't want the AI buttons, the cleanest option is to <em>hide</em> the buttons rather than switch features off. That's what I built <strong>Tidy for Gmail</strong> for. It's a small Chrome extension with a separate on/off switch for:</p>
@@ -181,7 +183,7 @@
   <h3>Can I remove the Gemini button without turning off smart features?</h3>
   <p>Not with Gmail's own settings. There's no switch that hides only the Gemini star, and turning off smart features takes your inbox tabs, Smart Compose and Smart Reply with it, while the star can still appear. A browser extension such as Tidy for Gmail can hide the button and leave those features on.</p>
   <h3>What do I lose if I turn off smart features in Gmail?</h3>
-  <p>Your Primary, Promotions and Social category tabs, Smart Compose, Smart Reply, and summary cards for travel, packages and orders, along with AI overviews.</p>
+  <p>If you use Gmail's own "smart features" switch, you lose your Primary, Promotions and Social category tabs, Smart Compose, Smart Reply, and summary cards for travel, packages and orders, along with AI overviews. <strong>This only happens with Gmail's switch — Tidy for Gmail doesn't touch any of these, so you keep all of it.</strong></p>
   <h3>How do I stop "Received 3 days ago. Reply?" messages?</h3>
   <p>Gear icon → See all settings → General → Nudges → uncheck both boxes → Save Changes.</p>
   <h3>Do these settings work in the Gmail phone app?</h3>
