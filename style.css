@@ -183,3 +183,16 @@ footer .links { display: flex; gap: 20px; }
 .guide-list a.title { font-size: 20px; font-weight: 700; color: var(--ink); text-decoration: none; }
 .guide-list a.title:hover { color: var(--blue); }
 .guide-list p { margin: 6px 0 0; color: var(--muted); }
+
+/* Announcement bar + guide promo */
+.announce { display: block; text-align: center; background: var(--ink); color: #fff; text-decoration: none; font-size: 14.5px; padding: 10px 16px; }
+.announce:hover { background: #000; }
+.announce-tag { display: inline-block; background: var(--blue); color: #fff; font-weight: 700; font-size: 12px; padding: 2px 9px; border-radius: 99px; margin-right: 8px; vertical-align: 1px; }
+.guide-promo { padding: 64px 0 8px; }
+.guide-card { display: grid; grid-template-columns: 1.1fr 1fr; gap: 36px; align-items: center; background: #fff; border: 2px solid var(--blue); border-radius: 18px; padding: 28px; text-decoration: none; color: var(--ink); box-shadow: 0 18px 48px rgba(26,115,232,.12); transition: transform .15s, box-shadow .15s; }
+.guide-card:hover { transform: translateY(-2px); box-shadow: 0 22px 56px rgba(26,115,232,.18); }
+.guide-card img { width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--line); }
+.guide-card h2 { margin: 0 0 10px; }
+.guide-card p { color: var(--muted); margin: 0 0 20px; font-size: 17px; }
+.guide-card .eyebrow { margin-bottom: 12px; }
+@media (max-width: 800px) { .guide-card { grid-template-columns: 1fr; gap: 20px; padding: 20px; } .announce { font-size: 13.5px; } }
